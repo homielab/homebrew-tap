@@ -1,6 +1,6 @@
 cask "skillsmate" do
-  version "0.5.1"
-  sha256 "9816818bc9b5378f35d3edcc0d3f1588e7bbfe1f60878cf8a5e8e307a46215e5"
+  version "0.6.0"
+  sha256 "2bc9dff2cd3f546602e5ae88f785bc158a7b93ac84a1fc7bd95443c7b81caee4"
 
   url "https://github.com/homielab/skillsmate/releases/download/v#{version}/SkillsMate_#{version}_universal.dmg"
   name "SkillsMate"
@@ -12,6 +12,7 @@ cask "skillsmate" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on :macos
 
   app "SkillsMate.app"
