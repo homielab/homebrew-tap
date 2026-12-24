@@ -1,6 +1,6 @@
 cask "skillsmate" do
-  version "0.6.0"
-  sha256 "2bc9dff2cd3f546602e5ae88f785bc158a7b93ac84a1fc7bd95443c7b81caee4"
+  version "0.7.0"
+  sha256 "ac8fe0185e5c5d30ddc1a4a81f3a5ae463c19ceed0f8b9c19becccde1ec937d4"
 
   url "https://github.com/homielab/skillsmate/releases/download/v#{version}/SkillsMate_#{version}_universal.dmg"
   name "SkillsMate"
